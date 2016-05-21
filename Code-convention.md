@@ -2,7 +2,7 @@
 
 This is not an exhaustive list
 
-- Class and Method must have one and only one responsability
+- Class and methods must have one and only one responsability
 - Try to avoid abbreviation
 - don't use variable prefix or suffix (like pVariable, lVariable, m_member for example)
 - Lines must not exceed 120 characters
