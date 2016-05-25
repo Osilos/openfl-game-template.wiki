@@ -1,4 +1,5 @@
 Add your localized text on : assets/localization/{name of langage}/foo.json
+
 You can easily change langage by calling :
 
     Localization.changeSelectLanguage()
