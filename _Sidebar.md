@@ -1,4 +1,4 @@
-# Pages
+# Links
 
 * [Getting Started](https://github.com/Osilos/openfl-game-template/wiki/1.-Getting-Started)
 * [Images and animations](https://github.com/Osilos/openfl-game-template/wiki/2.-Images-and-animations)
